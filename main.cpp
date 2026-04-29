@@ -1,0 +1,361 @@
+#include "SSDL.h"
+
+int main(int argc, char** argv)
+{
+    const SSDL_Color BABY_BLUE = SSDL_CreateColor(52, 204, 235);
+
+    SSDL_RenderClear(BABY_BLUE);
+
+    // Here comes the sun doo doo doo, it's rendered
+    const SSDL_Color ORANGE = SSDL_CreateColor(217, 106, 15);
+
+    SSDL_SetRenderDrawColor(ORANGE);
+    SSDL_RenderDrawCircle(500, 50, 75); // Draws a big circle for a head
+    SSDL_RenderFillCircle(500, 50, 75);
+
+    // Random Ass Red Square being rendered
+   // SSDL_Color(255, 0, 0); // Create and return a color
+   // SSDL_SetRenderDrawColor(RED);
+   // SSDL_RenderFillRect(0, 0, 100, 100);
+
+    // Draws the house in blue color
+    SSDL_SetRenderDrawColor(BLUE);
+    SSDL_RenderFillRect(200, 280, 250, 200);
+
+    // Roof Outlines
+    SSDL_SetRenderDrawColor(BLACK);
+    SSDL_RenderDrawLine(200, 280, 280, 40);
+    SSDL_RenderDrawLine(450, 280, 350, 40);
+    SSDL_RenderDrawLine(280, 40, 350, 40);
+
+    // Roof being colored in with a lot of lines one at a time, make it more efficient when i learn more complex functions
+    SSDL_SetRenderDrawColor(SSDL_CreateColor(139, 69, 19)); // Brown roof
+    SSDL_RenderDrawLine(200, 280, 279, 40);
+    SSDL_RenderDrawLine(201, 280, 280, 40);
+    SSDL_RenderDrawLine(202, 280, 281, 40);
+    SSDL_RenderDrawLine(203, 280, 282, 40);
+    SSDL_RenderDrawLine(204, 280, 283, 40);
+    SSDL_RenderDrawLine(205, 280, 284, 40);
+    SSDL_RenderDrawLine(206, 280, 285, 40);
+    SSDL_RenderDrawLine(207, 280, 286, 40);
+    SSDL_RenderDrawLine(208, 280, 287, 40);
+    SSDL_RenderDrawLine(209, 280, 288, 40);
+    SSDL_RenderDrawLine(210, 280, 289, 40);
+    SSDL_RenderDrawLine(211, 280, 290, 40);
+    SSDL_RenderDrawLine(212, 280, 291, 40);
+    SSDL_RenderDrawLine(213, 280, 292, 40);
+    SSDL_RenderDrawLine(214, 280, 293, 40);
+    SSDL_RenderDrawLine(215, 280, 294, 40);
+    SSDL_RenderDrawLine(216, 280, 295, 40);
+    SSDL_RenderDrawLine(217, 280, 296, 40);
+    SSDL_RenderDrawLine(218, 280, 297, 40);
+    SSDL_RenderDrawLine(219, 280, 298, 40);
+    SSDL_RenderDrawLine(220, 280, 299, 40);
+    SSDL_RenderDrawLine(221, 280, 300, 40);
+    SSDL_RenderDrawLine(222, 280, 301, 40);
+    SSDL_RenderDrawLine(223, 280, 302, 40);
+    SSDL_RenderDrawLine(224, 280, 303, 40);
+    SSDL_RenderDrawLine(225, 280, 304, 40);
+    SSDL_RenderDrawLine(226, 280, 305, 40);
+    SSDL_RenderDrawLine(227, 280, 306, 40);
+    SSDL_RenderDrawLine(228, 280, 307, 40);
+    SSDL_RenderDrawLine(229, 280, 308, 40);
+    SSDL_RenderDrawLine(230, 280, 309, 40);
+    SSDL_RenderDrawLine(231, 280, 310, 40);
+    SSDL_RenderDrawLine(232, 280, 311, 40);
+    SSDL_RenderDrawLine(233, 280, 312, 40);
+    SSDL_RenderDrawLine(234, 280, 313, 40);
+    SSDL_RenderDrawLine(235, 280, 314, 40);
+    SSDL_RenderDrawLine(236, 280, 315, 40);
+    SSDL_RenderDrawLine(237, 280, 316, 40);
+    SSDL_RenderDrawLine(238, 280, 317, 40);
+    SSDL_RenderDrawLine(239, 280, 318, 40);
+    SSDL_RenderDrawLine(240, 280, 319, 40);
+    SSDL_RenderDrawLine(241, 280, 320, 40);
+    SSDL_RenderDrawLine(242, 280, 321, 40);
+    SSDL_RenderDrawLine(243, 280, 322, 40);
+    SSDL_RenderDrawLine(244, 280, 323, 40);
+    SSDL_RenderDrawLine(245, 280, 324, 40);
+    SSDL_RenderDrawLine(246, 280, 325, 40);
+    SSDL_RenderDrawLine(247, 280, 326, 40);
+    SSDL_RenderDrawLine(248, 280, 327, 40);
+    SSDL_RenderDrawLine(249, 280, 328, 40);
+    SSDL_RenderDrawLine(250, 280, 329, 40);
+    SSDL_RenderDrawLine(251, 280, 330, 40);
+    SSDL_RenderDrawLine(252, 280, 331, 40);
+    SSDL_RenderDrawLine(253, 280, 332, 40);
+    SSDL_RenderDrawLine(254, 280, 333, 40);
+    SSDL_RenderDrawLine(255, 280, 334, 40);
+    SSDL_RenderDrawLine(256, 280, 335, 40);
+    SSDL_RenderDrawLine(257, 280, 336, 40);
+    SSDL_RenderDrawLine(258, 280, 337, 40);
+    SSDL_RenderDrawLine(259, 280, 338, 40);
+    SSDL_RenderDrawLine(260, 280, 339, 40);
+    SSDL_RenderDrawLine(261, 280, 340, 40);
+    SSDL_RenderDrawLine(262, 280, 341, 40);
+    SSDL_RenderDrawLine(263, 280, 342, 40);
+    SSDL_RenderDrawLine(264, 280, 343, 40);
+    SSDL_RenderDrawLine(265, 280, 344, 40);
+    SSDL_RenderDrawLine(266, 280, 345, 40);
+    SSDL_RenderDrawLine(267, 280, 346, 40);
+    SSDL_RenderDrawLine(268, 280, 347, 40);
+
+// Comment from here if need be
+      SSDL_RenderDrawLine(450, 280, 350, 40);
+      SSDL_RenderDrawLine(449, 280, 349, 40);
+      SSDL_RenderDrawLine(449, 280, 349, 40);
+SSDL_RenderDrawLine(448, 280, 348, 40);
+SSDL_RenderDrawLine(447, 280, 347, 40);
+SSDL_RenderDrawLine(446, 280, 346, 40);
+SSDL_RenderDrawLine(445, 280, 345, 40);
+SSDL_RenderDrawLine(444, 280, 344, 40);
+SSDL_RenderDrawLine(443, 280, 343, 40);
+SSDL_RenderDrawLine(442, 280, 342, 40);
+SSDL_RenderDrawLine(441, 280, 341, 40);
+SSDL_RenderDrawLine(440, 280, 340, 40);
+SSDL_RenderDrawLine(439, 280, 339, 40);
+SSDL_RenderDrawLine(438, 280, 338, 40);
+SSDL_RenderDrawLine(437, 280, 337, 40);
+SSDL_RenderDrawLine(436, 280, 336, 40);
+SSDL_RenderDrawLine(435, 280, 335, 40);
+SSDL_RenderDrawLine(434, 280, 334, 40);
+SSDL_RenderDrawLine(433, 280, 333, 40);
+SSDL_RenderDrawLine(432, 280, 332, 40);
+SSDL_RenderDrawLine(431, 280, 331, 40);
+SSDL_RenderDrawLine(430, 280, 330, 40);
+SSDL_RenderDrawLine(429, 280, 329, 40);
+SSDL_RenderDrawLine(428, 280, 328, 40);
+SSDL_RenderDrawLine(427, 280, 327, 40);
+SSDL_RenderDrawLine(426, 280, 326, 40);
+SSDL_RenderDrawLine(425, 280, 325, 40);
+SSDL_RenderDrawLine(424, 280, 324, 40);
+SSDL_RenderDrawLine(423, 280, 323, 40);
+SSDL_RenderDrawLine(422, 280, 322, 40);
+SSDL_RenderDrawLine(421, 280, 321, 40);
+SSDL_RenderDrawLine(420, 280, 320, 40);
+SSDL_RenderDrawLine(419, 280, 319, 40);
+SSDL_RenderDrawLine(418, 280, 318, 40);
+SSDL_RenderDrawLine(417, 280, 317, 40);
+SSDL_RenderDrawLine(416, 280, 316, 40);
+SSDL_RenderDrawLine(415, 280, 315, 40);
+// To i think here
+SSDL_RenderDrawLine(414, 280, 314, 40);
+SSDL_RenderDrawLine(413, 280, 313, 40);
+SSDL_RenderDrawLine(412, 280, 312, 40);
+SSDL_RenderDrawLine(411, 280, 311, 40);
+SSDL_RenderDrawLine(410, 280, 310, 40);
+SSDL_RenderDrawLine(409, 280, 309, 40);
+SSDL_RenderDrawLine(408, 280, 308, 40);
+SSDL_RenderDrawLine(407, 280, 307, 40);
+SSDL_RenderDrawLine(406, 280, 306, 40);
+SSDL_RenderDrawLine(405, 280, 305, 40);
+SSDL_RenderDrawLine(404, 280, 304, 40);
+SSDL_RenderDrawLine(403, 280, 303, 40);
+SSDL_RenderDrawLine(402, 280, 302, 40);
+SSDL_RenderDrawLine(401, 280, 301, 40);
+SSDL_RenderDrawLine(400, 280, 300, 40);
+SSDL_RenderDrawLine(399, 280, 299, 40);
+SSDL_RenderDrawLine(398, 280, 298, 40);
+SSDL_RenderDrawLine(397, 280, 297, 40);
+SSDL_RenderDrawLine(396, 280, 296, 40);
+SSDL_RenderDrawLine(395, 280, 295, 40);
+SSDL_RenderDrawLine(394, 280, 294, 40);
+SSDL_RenderDrawLine(393, 280, 293, 40);
+SSDL_RenderDrawLine(392, 280, 292, 40);
+SSDL_RenderDrawLine(391, 280, 291, 40);
+SSDL_RenderDrawLine(390, 280, 290, 40);
+SSDL_RenderDrawLine(389, 280, 289, 40);
+SSDL_RenderDrawLine(388, 280, 288, 40);
+SSDL_RenderDrawLine(387, 280, 287, 40);
+SSDL_RenderDrawLine(386, 280, 286, 40);
+SSDL_RenderDrawLine(385, 280, 285, 40);
+SSDL_RenderDrawLine(384, 280, 284, 40);
+SSDL_RenderDrawLine(383, 280, 283, 40);
+SSDL_RenderDrawLine(382, 280, 282, 40);
+SSDL_RenderDrawLine(381, 280, 281, 40);
+SSDL_RenderDrawLine(380, 280, 280, 40);
+SSDL_RenderDrawLine(379, 280, 279, 40);
+SSDL_RenderDrawLine(378, 280, 278, 40);
+SSDL_RenderDrawLine(377, 280, 277, 40);
+SSDL_RenderDrawLine(376, 280, 276, 40);
+SSDL_RenderDrawLine(375, 280, 275, 40);
+SSDL_RenderDrawLine(374, 280, 274, 40);
+SSDL_RenderDrawLine(373, 280, 273, 40);
+SSDL_RenderDrawLine(372, 280, 272, 40);
+SSDL_RenderDrawLine(371, 280, 271, 40);
+SSDL_RenderDrawLine(370, 280, 270, 40);
+SSDL_RenderDrawLine(369, 280, 269, 40);
+SSDL_RenderDrawLine(269, 280, 348, 40);
+SSDL_RenderDrawLine(270, 280, 347, 40);
+SSDL_RenderDrawLine(271, 280, 346, 40);
+SSDL_RenderDrawLine(272, 280, 345, 40);
+SSDL_RenderDrawLine(273, 280, 344, 40);
+SSDL_RenderDrawLine(274, 280, 343, 40);
+SSDL_RenderDrawLine(275, 280, 342, 40);
+SSDL_RenderDrawLine(276, 280, 341, 40);
+SSDL_RenderDrawLine(277, 280, 340, 40);
+SSDL_RenderDrawLine(278, 280, 339, 40);
+SSDL_RenderDrawLine(279, 280, 338, 40);
+SSDL_RenderDrawLine(280, 280, 337, 40);
+SSDL_RenderDrawLine(281, 280, 336, 40);
+SSDL_RenderDrawLine(282, 280, 335, 40);
+SSDL_RenderDrawLine(283, 280, 334, 40);
+SSDL_RenderDrawLine(284, 280, 333, 40);
+SSDL_RenderDrawLine(285, 280, 332, 40);
+SSDL_RenderDrawLine(286, 280, 331, 40);
+SSDL_RenderDrawLine(287, 280, 330, 40);
+SSDL_RenderDrawLine(288, 280, 329, 40);
+SSDL_RenderDrawLine(289, 280, 328, 40);
+SSDL_RenderDrawLine(290, 280, 327, 40);
+SSDL_RenderDrawLine(291, 280, 326, 40);
+SSDL_RenderDrawLine(292, 280, 325, 40);
+SSDL_RenderDrawLine(293, 280, 324, 40);
+SSDL_RenderDrawLine(294, 280, 323, 40);
+SSDL_RenderDrawLine(295, 280, 322, 40);
+SSDL_RenderDrawLine(296, 280, 321, 40);
+SSDL_RenderDrawLine(297, 280, 320, 40);
+SSDL_RenderDrawLine(298, 280, 319, 40);
+SSDL_RenderDrawLine(299, 280, 318, 40);
+SSDL_RenderDrawLine(300, 280, 317, 40);
+SSDL_RenderDrawLine(301, 280, 316, 40);
+SSDL_RenderDrawLine(302, 280, 315, 40);
+SSDL_RenderDrawLine(303, 280, 314, 40);
+SSDL_RenderDrawLine(304, 280, 313, 40);
+SSDL_RenderDrawLine(305, 280, 312, 40);
+SSDL_RenderDrawLine(306, 280, 311, 40);
+SSDL_RenderDrawLine(307, 280, 310, 40);
+SSDL_RenderDrawLine(308, 280, 309, 40);
+SSDL_RenderDrawLine(309, 280, 308, 40);
+SSDL_RenderDrawLine(310, 280, 307, 40);
+SSDL_RenderDrawLine(311, 280, 306, 40);
+SSDL_RenderDrawLine(312, 280, 305, 40);
+SSDL_RenderDrawLine(313, 280, 304, 40);
+SSDL_RenderDrawLine(314, 280, 303, 40);
+SSDL_RenderDrawLine(315, 280, 302, 40);
+SSDL_RenderDrawLine(316, 280, 301, 40);
+SSDL_RenderDrawLine(317, 280, 300, 40);
+SSDL_RenderDrawLine(318, 280, 299, 40);
+SSDL_RenderDrawLine(319, 280, 298, 40);
+SSDL_RenderDrawLine(320, 280, 297, 40);
+SSDL_RenderDrawLine(321, 280, 296, 40);
+SSDL_RenderDrawLine(322, 280, 295, 40);
+SSDL_RenderDrawLine(323, 280, 294, 40);
+SSDL_RenderDrawLine(324, 280, 293, 40);
+SSDL_RenderDrawLine(325, 280, 292, 40);
+SSDL_RenderDrawLine(326, 280, 291, 40);
+SSDL_RenderDrawLine(327, 280, 290, 40);
+SSDL_RenderDrawLine(328, 280, 289, 40);
+SSDL_RenderDrawLine(329, 280, 288, 40);
+SSDL_RenderDrawLine(330, 280, 287, 40);
+SSDL_RenderDrawLine(331, 280, 286, 40);
+SSDL_RenderDrawLine(332, 280, 285, 40);
+SSDL_RenderDrawLine(333, 280, 284, 40);
+SSDL_RenderDrawLine(334, 280, 283, 40);
+SSDL_RenderDrawLine(335, 280, 282, 40);
+SSDL_RenderDrawLine(336, 280, 281, 40);
+SSDL_RenderDrawLine(337, 280, 280, 40);
+SSDL_RenderDrawLine(338, 280, 279, 40);
+SSDL_RenderDrawLine(339, 280, 278, 40);
+SSDL_RenderDrawLine(340, 280, 277, 40);
+SSDL_RenderDrawLine(341, 280, 276, 40);
+SSDL_RenderDrawLine(342, 280, 275, 40);
+SSDL_RenderDrawLine(343, 280, 274, 40);
+SSDL_RenderDrawLine(344, 280, 273, 40);
+SSDL_RenderDrawLine(345, 280, 272, 40);
+SSDL_RenderDrawLine(346, 280, 271, 40);
+SSDL_RenderDrawLine(347, 280, 270, 40);
+SSDL_RenderDrawLine(348, 280, 269, 40);
+SSDL_RenderDrawLine(349, 280, 268, 40);
+SSDL_RenderDrawLine(350, 280, 267, 40);
+SSDL_RenderDrawLine(351, 280, 266, 40);
+SSDL_RenderDrawLine(352, 280, 265, 40);
+SSDL_RenderDrawLine(353, 280, 264, 40);
+SSDL_RenderDrawLine(354, 280, 263, 40);
+SSDL_RenderDrawLine(355, 280, 262, 40);
+SSDL_RenderDrawLine(356, 280, 261, 40);
+SSDL_RenderDrawLine(357, 280, 260, 40);
+SSDL_RenderDrawLine(358, 280, 259, 40);
+SSDL_RenderDrawLine(359, 280, 258, 40);
+SSDL_RenderDrawLine(360, 280, 257, 40);
+SSDL_RenderDrawLine(361, 280, 256, 40);
+SSDL_RenderDrawLine(362, 280, 255, 40);
+SSDL_RenderDrawLine(363, 280, 254, 40);
+SSDL_RenderDrawLine(364, 280, 253, 40);
+SSDL_RenderDrawLine(365, 280, 252, 40);
+SSDL_RenderDrawLine(366, 280, 251, 40);
+SSDL_RenderDrawLine(367, 280, 250, 40);
+SSDL_RenderDrawLine(368, 280, 249, 40);
+SSDL_RenderDrawLine(369, 280, 248, 40);
+SSDL_RenderDrawLine(370, 280, 247, 40);
+SSDL_RenderDrawLine(371, 280, 246, 40);
+SSDL_RenderDrawLine(372, 280, 245, 40);
+SSDL_RenderDrawLine(373, 280, 244, 40);
+SSDL_RenderDrawLine(374, 280, 243, 40);
+SSDL_RenderDrawLine(375, 280, 242, 40);
+SSDL_RenderDrawLine(376, 280, 241, 40);
+SSDL_RenderDrawLine(377, 280, 240, 40);
+SSDL_RenderDrawLine(378, 280, 239, 40);
+SSDL_RenderDrawLine(379, 280, 238, 40);
+SSDL_RenderDrawLine(380, 280, 237, 40);
+SSDL_RenderDrawLine(381, 280, 236, 40);
+SSDL_RenderDrawLine(382, 280, 235, 40);
+SSDL_RenderDrawLine(383, 280, 234, 40);
+SSDL_RenderDrawLine(384, 280, 233, 40);
+SSDL_RenderDrawLine(385, 280, 232, 40);
+SSDL_RenderDrawLine(386, 280, 231, 40);
+SSDL_RenderDrawLine(387, 280, 230, 40);
+SSDL_RenderDrawLine(388, 280, 229, 40);
+SSDL_RenderDrawLine(389, 280, 228, 40);
+SSDL_RenderDrawLine(390, 280, 227, 40);
+SSDL_RenderDrawLine(391, 280, 226, 40);
+SSDL_RenderDrawLine(392, 280, 225, 40);
+SSDL_RenderDrawLine(393, 280, 224, 40);
+SSDL_RenderDrawLine(394, 280, 223, 40);
+SSDL_RenderDrawLine(395, 280, 222, 40);
+SSDL_RenderDrawLine(396, 280, 221, 40);
+SSDL_RenderDrawLine(397, 280, 220, 40);
+SSDL_RenderDrawLine(398, 280, 219, 40);
+SSDL_RenderDrawLine(399, 280, 218, 40);
+SSDL_RenderDrawLine(400, 280, 217, 40);
+SSDL_RenderDrawLine(401, 280, 216, 40);
+SSDL_RenderDrawLine(402, 280, 215, 40);
+SSDL_RenderDrawLine(403, 280, 214, 40);
+SSDL_RenderDrawLine(404, 280, 213, 40);
+SSDL_RenderDrawLine(405, 280, 212, 40);
+SSDL_RenderDrawLine(406, 280, 211, 40);
+SSDL_RenderDrawLine(407, 280, 210, 40);
+SSDL_RenderDrawLine(408, 280, 209, 40);
+SSDL_RenderDrawLine(409, 280, 208, 40);
+SSDL_RenderDrawLine(410, 280, 207, 40);
+SSDL_RenderDrawLine(411, 280, 206, 40);
+SSDL_RenderDrawLine(412, 280, 205, 40);
+SSDL_RenderDrawLine(413, 280, 204, 40);
+SSDL_RenderDrawLine(414, 280, 203, 40);
+SSDL_RenderDrawLine(415, 280, 202, 40);
+SSDL_RenderDrawLine(416, 280, 201, 40);
+SSDL_RenderDrawLine(417, 280, 200, 40);
+SSDL_RenderDrawLine(418, 280, 199, 40);
+SSDL_RenderDrawLine(419, 280, 198, 40);
+SSDL_RenderDrawLine(420, 280, 197, 40);
+SSDL_RenderDrawLine(421, 280, 196, 40);
+SSDL_RenderDrawLine(422, 280, 195, 40);
+SSDL_RenderDrawLine(423, 280, 194, 40);
+SSDL_RenderDrawLine(424, 280, 193, 40);
+SSDL_RenderDrawLine(425, 280, 192, 40);
+SSDL_RenderDrawLine(426, 280, 191, 40);
+SSDL_RenderDrawLine(427, 280, 190, 40);
+
+
+// Rectangle to fill in gap cause i am getting impatient
+SSDL_RenderFillRect(250, 150, 147, 40);
+
+
+
+
+    SSDL_WaitKey(); // Waits for user to press any key to exit
+
+    return 0;
+
+
+
+}
